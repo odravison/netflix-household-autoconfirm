@@ -1,6 +1,6 @@
 # Netflix Household auto-confirm (AWS Lambda)
 
-Gmail filter → Cloudflare Email Worker → **this Lambda** → opens the "Sim, fui eu" link in headless Chromium → clicks **Confirmar atualização** → checks for "Você atualizou sua residência Netflix".
+Gmail filter → [Cloudflare Email Worker](worker/) → **this Lambda** → opens the "Sim, fui eu" link in headless Chromium → clicks **Confirmar atualização** → checks for "Você atualizou sua residência Netflix".
 
 No S3 needed: the libraries go in a small Lambda Layer (`layer.zip`, ~8 MB), and Chrome itself is downloaded into `/tmp` on cold starts from the official [@sparticuz/chromium](https://github.com/Sparticuz/chromium/releases) release.
 
@@ -12,6 +12,7 @@ No S3 needed: the libraries go in a small Lambda Layer (`layer.zip`, ~8 MB), and
 | `extract.mjs` | Parses the MIME email and picks the confirmation link (only `https://*.netflix.com` links) |
 | `browser.mjs` | Downloads/starts Chromium, opens the link, clicks `data-uia="update-household-confirm-cta"`, waits for the success heading |
 | `test/extract.test.mjs` | Local tests for everything except the browser (`npm test`) |
+| `worker/` | Cloudflare Email Worker that forwards the email to the Lambda, with its own [setup guide](worker/README.md) |
 
 ## Deploy (console only)
 
