@@ -1,0 +1,6 @@
+node_modules/
+build/
+layer.zip
+function.zip
+.DS_Store
+.env

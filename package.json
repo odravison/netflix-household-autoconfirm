@@ -1,0 +1,15 @@
+{
+  "name": "netflix-household-lambda",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node test/extract.test.mjs"
+  },
+  "dependencies": {
+    "@sparticuz/chromium-min": "158.0.1",
+    "mailparser": "3.15.5",
+    "puppeteer-core": "26.0.0"
+  }
+}

@@ -1,0 +1,53 @@
+Received: from mail-dl1-x1233.google.com by cloudflare-email.net (cloudflare)
+	for <trigger@example.app>; Mon, 14 Dec 2026 22:00:24 +0000
+Authentication-Results: mx.cloudflare.net;
+	dkim=pass header.d=account.netflix.com header.s=sel1 header.b=AAAA;
+	dkim=pass header.d=amazonses.com header.s=sel2 header.b=BBBB;
+	dmarc=pass header.from=account.netflix.com policy.dmarc=reject;
+	spf=pass smtp.mailfrom="me+caf_=trigger=example.app@gmail.com";
+	arc=pass smtp.remote-ip="2607:f8b0:4864:20::1233"
+Received: by mail-dl1-x1233.google.com with SMTP id abc
+	for <trigger@example.app>; Mon, 14 Dec 2026 14:00:24 -0800 (PST)
+Authentication-Results: mx.google.com;
+	dkim=pass header.i=@account.netflix.com;
+	dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=netflix.com
+Date: Mon, 14 Dec 2026 22:00:21 +0000
+From: Netflix <info@account.netflix.com>
+To: me@gmail.com
+Subject: =?UTF-8?Q?Importante:_Como_atualizar_sua_resid=C3=AAncia_Netflix?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="----=_Part_1_1"
+
+------=_Part_1_1
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Voc=C3=AA pediu para atualizar sua resid=C3=AAncia Netflix?
+
+Sim, fui eu
+[https://www.netflix.com/account/update-primary-location?nftoken=3DFAKE]
+------=_Part_1_1
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><body>
+<a href=3D"https://www.netflix.com/browse?g=3Dabc&amp;lkid=3DURL_LOGO&amp;l=
+nktrk=3DEVO" class=3D"disabled-plaintext"><img src=3D"https://assets.nflxex=
+t.com/us/email/gem/nflx.png" alt=3D"Netflix"></a>
+<td>Se voc=C3=AA n=C3=A3o fez essa solicita=C3=A7=C3=A3o, considere <a href=
+=3D"https://www.netflix.com/password?g=3Dabc&amp;lkid=3DURL_PASSWORD&amp;nfto=
+ken=3DPWD%2FTOKEN%2B1" style=3D"color: inherit;"> alterar sua senha.</a></td>
+<td>Solicitado por Fulano em um aparelho <b>LG - Smart TV</b></td>
+<td class=3D"button-td"><a class=3D"body-standard-heavy" href=3D"https://www=
+.netflix.com/account/update-primary-location?nftoken=3DBgi/xOvcFAKE+TOKEN/w=
+ith+plus/AND/slash&amp;g=3Dabc&amp;lnktrk=3DEVO&amp;operation=3Dupdate&amp;=
+lkid=3DUPDATE_HOUSEHOLD_REQUESTED_OTP_CTA" style=3D"display: block;">Sim, fu=
+i eu</a></td>
+<td>recomendamos <a href=3D"https://www.netflix.com/ManageAccountAccess?g=3D=
+abc&amp;lkid=3DURL_MANAGE_ACCOUNT_ACCESS">desconectar todos os aparelhos des=
+conhecidos</a>.</td>
+<td>Acesse a <a href=3D"https://help.netflix.com/help?g=3Dabc&amp;lkid=3DURL_=
+HELP">Central de Ajuda</a></td>
+</body></html>
+------=_Part_1_1--
